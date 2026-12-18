@@ -1,0 +1,117 @@
+:root { font-family: 'DM Sans Variable', sans-serif; color: #211e34; background: #f7f7fb; --violet: #6741d9; --muted: #716f81; --line: #e8e7ef; }
+* { box-sizing: border-box }
+body, h1, h2, p, ol { margin: 0 }
+button, input, select { font: inherit; color: inherit; border: 0; background: none; min-width: 0 }
+button, select { cursor: pointer }
+button:disabled { cursor: default }
+button, .brand, header label, .picker, .clock, h2, .panel-head, .mode, .live, .stats span, .row, .actions, form { display: flex; align-items: center }
+button { justify-content: center; transition: background .15s, border-color .15s; gap: 7px }
+button:focus-visible, select:focus-visible { outline: 3px solid #bcabff; outline-offset: 2px }
+svg { width: 18px; height: 18px; stroke-width: 1.9; flex-shrink: 0 }
+.wrap { width: min(1216px, 93%); margin: 0 auto }
+header { background: white; border-bottom: 1px solid var(--line) }
+header .wrap { display: flex; align-items: center; height: 80px; gap: 28px }
+.brand { font-size: 25px; font-weight: 900; letter-spacing: -1.4px; gap: 10px; margin-right: auto }
+.brand span { position: relative; display: grid; place-items: center; background: var(--violet); border-radius: 12px; width: 38px; height: 38px; color: white; transform: rotate(-6deg) }
+.brand svg { width: 25px; height: 25px; stroke-width: 2.2 }
+.brand i { position: absolute; top: 19px; border: solid white; border-width: 0 2px 2px; width: 10px; height: 5px; border-radius: 0 0 8px 8px }
+.clock, header label { color: var(--muted); font-size: 14px; gap: 9px; font-weight: 500 }
+.clock svg { width: 16px }
+header label { border-left: 1px solid var(--line); padding-left: 26px; gap: 12px }
+.picker { position: relative; color: #252033 }
+.picker strong { position: absolute; left: 9px; background: #ece6ff; color: #5933bc; border-radius: 50%; width: 29px; height: 29px; display: grid; place-items: center; pointer-events: none }
+.picker svg { position: absolute; right: 11px; pointer-events: none; width: 15px }
+select { appearance: none; padding: 0 34px 0 46px; height: 45px; border-radius: 24px; border: 1px solid #dedde6; font-weight: 700 }
+main.wrap { display: grid; grid-template-columns: minmax(0, 1.85fr) minmax(335px, 1fr); gap: 24px; margin: 32px auto; height: clamp(545px, calc(100dvh - 145px), 890px) }
+.panel { background: white; border: 1px solid #e4e3ec; border-radius: 22px; box-shadow: 0 3px 7px #21124104; display: flex; flex-direction: column; overflow: hidden; min-height: 0 }
+.panel-head, .row { justify-content: space-between; gap: 10px }
+.panel-head { padding: 0 25px; min-height: 74px; border-bottom: 1px solid var(--line) }
+h2 { font-size: 18px; letter-spacing: -.55px; gap: 10px; font-weight: 750 }
+h2 svg { color: var(--violet); width: 22px; height: 22px; stroke-width: 2.1 }
+.mode, .live { font-size: 12px; font-weight: 650; border-radius: 20px; padding: 5px 10px; gap: 6px }
+.mode { color: #6540be; background: #f4f0ff }
+.mode svg, .stats svg { width: 16px; height: 16px }
+.live, .paid { color: #168462; background: #e9f9f2 }
+.live i { width: 7px; height: 7px; border-radius: 100%; background: currentColor }
+.down, .review { color: #ab6210; background: #fff4e2 }
+.welcome, .empty { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 18px }
+.bag { width: clamp(146px, 22vh, 220px); height: auto; margin: -18px 0 19px }
+h1 { font-size: clamp(25px, 2.4vw, 33px); letter-spacing: -1.2px; font-weight: 770; line-height: 1.2 }
+.welcome p, .empty p { color: var(--muted); margin-top: 10px; font-size: 15px; line-height: 1.55 }
+.starters { margin-top: 27px; display: flex; flex-wrap: wrap; justify-content: center; gap: 9px }
+.starters button, .actions button { border-radius: 22px; padding: 10px 15px; font-size: 14px; font-weight: 600; border: 1px solid #dedde8 }
+.starters button:hover, .actions button:hover, select:hover { background: #f6f3ff; border-color: #c2b0f6 }
+.starters svg { color: var(--violet); width: 17px }
+form { margin: 0 25px 25px; border: 1px solid #dcd9e7; border-radius: 19px; padding: 10px; box-shadow: 0 3px 9px #35226408 }
+form:focus-within { border-color: #9979ef; box-shadow: 0 0 0 3px #ede8ff }
+input { padding: 0 10px; flex: 1; height: 42px; outline: none }
+input::placeholder { color: #8d889c }
+form button, .actions button:first-child { color: white; background: var(--violet); border-color: var(--violet) }
+form button { width: 42px; height: 42px; border-radius: 13px }
+form button:disabled { background: #aa96ed }
+form button:hover:enabled, .actions button:first-child:hover { background: #5132b1 }
+form svg { width: 23px; height: 23px; stroke-width: 2.4 }
+.stats { display: grid; grid-template-columns: 1fr 1fr; padding: 23px; gap: 12px }
+.stats > div { background: #f0faf6; color: #157759; border-radius: 15px; padding: 16px }
+.stats > div + div { background: #fff7eb; color: #a65f10 }
+.stats span { font-size: 13px; gap: 6px; font-weight: 650 }
+.stats strong { display: block; font-size: 28px; margin-top: 6px; letter-spacing: -1px }
+.feed-label { color: var(--muted); font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; display: flex; align-items: center; gap: 14px; margin: 4px 24px 0 }
+.feed-label::after { content: ''; height: 1px; flex: 1; background: var(--line) }
+.empty > div { background: #f5f4fa; color: #878299; width: 60px; height: 60px; border-radius: 50%; display: grid; place-items: center; margin-bottom: 15px }
+.empty svg { width: 28px; height: 28px; stroke-width: 1.6 }
+.empty b { letter-spacing: -.35px }
+.empty p { font-size: 14px; margin-top: 6px; max-width: 232px }
+.ledger .empty { padding-bottom: 110px }
+.thread, .feed { overflow-y: auto; flex: 1; padding: 22px 25px; scrollbar-width: thin }
+.bot, .user, .feed li { display: flex; gap: 10px; align-items: flex-start; margin-bottom: 18px; line-height: 1.55; font-size: 15px }
+.user { justify-content: flex-end }
+.avatar, .event-icon { width: 33px; height: 33px; flex-shrink: 0; display: grid; place-items: center; border-radius: 50% }
+.avatar { background: #ede6ff; color: var(--violet) }
+.bubble { background: #f6f5fa; padding: 12px 16px; border-radius: 3px 18px 18px; max-width: 85%; overflow-wrap: anywhere; white-space: pre-line }
+.user .bubble { background: var(--violet); color: white; border-radius: 18px 3px 18px 18px }
+.bubble.REVIEW { background: #fff5e6 }
+.bubble.REFUNDED { background: #e8f9f2 }
+.actions { margin-top: 13px; gap: 9px; flex-wrap: wrap }
+.actions button { padding: 8px 12px; background: white }
+.order { background: white; border: 1px solid var(--line); border-radius: 12px; font-size: 14px; padding: 13px; margin-top: 10px }
+.order p, .feed p, .detail, .thinking, small { color: var(--muted); font-size: 13px }
+.order p { margin: 4px 0 9px }
+.feed { padding-top: 0 }
+.feed li { padding: 18px 0; margin: 0; font-size: 14px; border-bottom: 1px solid var(--line) }
+.feed li > div:last-child { flex: 1 }
+.feed p { margin: 2px 0 5px }
+.detail { color: #474259 }
+small { display: block; margin-top: 5px; font-size: 11px }
+.error { padding: 10px; margin: 10px 20px; display: flex; align-items: center; color: #992f30; background: #fff0ef; border-radius: 10px; font-size: 14px }
+.error button { flex-shrink: 0; text-decoration: underline }
+@media (max-width: 960px) {
+  .wrap { width: 96% }
+  main.wrap { gap: 14px; grid-template-columns: minmax(0, 1fr) 310px }
+  .stats { padding: 15px; gap: 9px }
+  .stats > div { padding: 12px 9px }
+  .stats span { font-size: 12px }
+  .panel-head { padding: 0 16px }
+  .starters button { padding: 9px; font-size: 13px }
+  .clock { font-size: 12px }
+}
+@media (max-width: 760px) {
+  header .wrap { height: 68px; gap: 10px }
+  .wrap { width: 94% }
+  .brand { font-size: 22px }
+  header label { border: none; padding: 0 }
+  header label > span, .clock { display: none }
+  main.wrap { display: flex; flex-direction: column; height: auto; margin: 14px auto }
+  .panel { border-radius: 17px }
+  .panel-head { min-height: 59px }
+  .chat { height: max(505px, calc(100dvh - 140px)) }
+  .ledger { min-height: 385px; max-height: 80dvh }
+  .ledger .empty { padding-bottom: 35px }
+  .bag { width: 144px }
+  .starters { margin-top: 20px }
+  .welcome p { font-size: 14px; max-width: 275px }
+  form { margin: 0 13px 13px; padding: 7px }
+  .thread { padding: 15px 12px }
+  .bubble { font-size: 14px; padding: 11px }
+  h2 { font-size: 16px }
+}

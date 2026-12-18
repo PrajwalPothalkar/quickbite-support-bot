@@ -1,0 +1,10 @@
+{
+  "compilerOptions": {
+    "target": "ES2023", "strict": true, "skipLibCheck": true,
+    "noUncheckedIndexedAccess": true, "exactOptionalPropertyTypes": true,
+    "verbatimModuleSyntax": true, "erasableSyntaxOnly": true,
+    "rewriteRelativeImportExtensions": true, "noUnusedLocals": true,
+    "noUnusedParameters": true
+  },
+  "files": []
+}
